@@ -84,17 +84,43 @@
   color: var(--text-dim);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 768px) {
   .nav {
-    width: 80px;
-    padding: 1.5rem 1rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    top: auto;
+    width: auto;
+    height: 70px;
+    flex-direction: row;
+    padding: 0 1rem;
+    border-radius: var(--radius-xl);
+    justify-content: space-around;
+    align-items: center;
   }
   
-  .logo, .userName, .userRole, .linkText {
+  .logo, .userName, .userRole, .linkText, .userCard {
     display: none;
   }
   
-  .nav {
-    align-items: center;
+  .menu {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin: 0;
+  }
+  
+  .menuItem {
+    margin-bottom: 0;
+  }
+  
+  .menuLink {
+    flex-direction: column;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+  }
+  
+  .menuLink span {
+    margin-right: 0 !important;
   }
 }

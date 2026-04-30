@@ -9,6 +9,7 @@ const menuItems = [
   { name: 'Kalendarz', path: '/calendar', icon: '📅' },
   { name: 'Notatki', path: '/notes', icon: '📝' },
   { name: 'Wydatki', path: '/expenses', icon: '💰' },
+  { name: 'Grupa', path: '/groups', icon: '👥' },
 ];
 
 export default function Navigation() {
